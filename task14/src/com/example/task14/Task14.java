@@ -5,9 +5,11 @@ public class Task14 {
 
     public static int reverse(int value) {
 
-        // TODO напишите здесь код, переставляющий цифры числа в обратном порядке
+        StringBuilder sb = new StringBuilder();
+        sb.append(value);
+        sb.reverse();
 
-        return 0;
+        return Integer.parseInt(sb.toString());
     }
 
     public static void main(String[] args) {

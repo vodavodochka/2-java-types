@@ -4,9 +4,17 @@ public class Task02 {
 
     public static String solution(String input) {
 
-        // TODO напишите здесь свою корректную реализацию этого метода, вместо сеществующей
-
-        return "";
+        long a = Long.parseLong(input);
+        if (a >= -128 && a <=127) {
+            return "byte";
+        }
+        if (a >= -32768 && a <= 32767) {
+            return "short";
+        }
+        if (a >= -2147483648 && a <= 2147483647) {
+            return "int";
+        }
+        return "long";
     }
 
     public static void main(String[] args) {
